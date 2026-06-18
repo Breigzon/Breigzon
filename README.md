@@ -1,16 +1,20 @@
-## Hi there 👋
+# ¡Hola, bienvenido a mi perfil!
 
-<!--
-**Breigzon/Breigzon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre Mí
 
-Here are some ideas to get you started:
+Soy Breigzon, Bachiller en Ingeniería Electrónica (UNMSM), apasionado por la inteligencia artificial, la automatización y el emprendimiento. Me especializo en desarrollo de agentes de IA, APIs backend y soluciones con LLMs. Actualmente en formación en AWS Cloud y Oracle AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos Destacados
+
+- **Agente de IA con Memoria y RAG:** Agente desplegado en Telegram con gestión de sesiones, RAG y filtros de seguridad.
+- **PitchLab API:** Backend en Node.js + Express integrado con Google Gemini para generar elevator pitches estructurados. Desplegado en Render.
+- **Rimay AI:** Asistente de turismo accesible vía WhatsApp usando Gemini y Supabase, desarrollado en hackathon.
+- **Robot Cuadrúpedo GECOSM-UNMSM:** Investigación en ROS/Gazebo como líder de equipo de ~20 personas.
+
+## Tecnologías
+
+Python · JavaScript · Node.js · Gemini API · n8n · RAG · Docker · AWS · ROS · SQL · Git
+
+## Contacto
+
+📧 breigzonandre@gmail.com · 🔗 [LinkedIn](https://www.linkedin.com/in/breigzon-turco)
