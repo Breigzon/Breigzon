@@ -9,7 +9,7 @@ Soy Breigzon, Bachiller en Ingeniería Electrónica (UNMSM), apasionado por la i
 - **Agente de IA con Memoria y RAG:** Agente desplegado en Telegram con gestión de sesiones, RAG y filtros de seguridad.
 - **PitchLab API:** Backend en Node.js + Express integrado con Google Gemini para generar elevator pitches estructurados. Desplegado en Render.
 - **Rimay AI:** Asistente de turismo accesible vía WhatsApp usando Gemini y Supabase, desarrollado en hackathon.
-- **Robot Cuadrúpedo GECOSM-UNMSM:** Investigación en ROS/Gazebo como líder de equipo de ~20 personas.
+- **Robot Cuadrúpedo GECOSM-UNMSM:** Líder de Investigación en la construcción de un Robot cuadrúpedo con ROS/Gazebo, el grupo está conformado por universitarios y profesionales de diversas universidades del Perú, aproximadamente 20 personas.
 
 ## Tecnologías
 
