@@ -2,7 +2,7 @@
 
 ## Sobre Mí
 
-Soy Breigzon, Bachiller en Ingeniería Electrónica (UNMSM), apasionado por la inteligencia artificial, la automatización y el emprendimiento. Me especializo en desarrollo de agentes de IA, APIs backend y soluciones con LLMs. Actualmente en formación en AWS Cloud y Oracle AI.
+Soy Breigzon, Bachiller en Ingeniería Electrónica (UNMSM), apasionado por la inteligencia artificial, la automatización y el emprendimiento. Me especializo en desarrollo de agentes de IA, APIs backend y soluciones con LLMs. Actualmente en formación en Azure, AWS Cloud y Oracle AI.
 
 ## Proyectos Destacados
 
